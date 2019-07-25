@@ -209,4 +209,4 @@ if (sender.selected) { // 显示表情键盘
 参考于`PPStickerKeyboard`的实现思路，在`TMSEmojItem`上添加`UILongPressGestureRecognizer`，依据手势`recognizer.state`的三种状态(`UIGestureRecognizerStateBegan`, `UIGestureRecognizerStateChanged`, `UIGestureRecognizerStateEnded`)来控制标签预览层的显示与隐藏
 自定义表情预览层的边框通过drawRect方法实现，考虑到drawRect对性能的影响，也可以使用`CAShapeLayer`来替换drawRect方法。
 
-[demo]()
+[demo](https://github.com/BranPeng/EmojiKeyboard/blob/master/TMSStickerView-master.zip)
